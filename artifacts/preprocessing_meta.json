@@ -1,0 +1,19 @@
+{
+  "dropped_columns": [],
+  "numeric_columns": [
+    "Unnamed: 0",
+    "CompPrice",
+    "Income",
+    "Advertising",
+    "Population",
+    "Age",
+    "Education"
+  ],
+  "categorical_columns": [
+    "ShelveLoc",
+    "Urban",
+    "US",
+    "high"
+  ],
+  "scaler_saved": true
+}
